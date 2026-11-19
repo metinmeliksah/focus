@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Live Application
+    url: https://focus.meliksah.org
+    about: Try the live hosted version of Pomodoro Tool - Melikşah
+  - name: Author Website
+    url: https://meliksah.org
+    about: More information and projects by Metin Melikşah Dermencioğlu
